@@ -9,21 +9,25 @@ single editorial front page, drawn scenes plus short factual labels in
 English. [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203)
 on make.fun.
 
-## The page
+## The page — v2 (final entry)
+
+All eight scenes happened, or were first reported, on Thursday 3 December
+2026. Every panel carries its own day label, so no story is dated as a day
+it did not happen on.
 
 - **Lead, Thu 3 Dec** — Kim Jong Un's train heads for Pyongyang, ending his
   first state visit to China.
-- **Wed 2 Dec** — Russian drones hit Kyiv (10 dead; German embassy and
-  National Opera damaged); Berlin plans a €6.7bn space shield; the UAE quits
-  the Sudan peace Quad.
-- **Tue 1 Dec** — A UN report finds both Israel and Hezbollah likely
-  committed war crimes in Lebanon; Nvidia's chief is grilled for 12 hours on
-  Capitol Hill; the yen slides past 160 to the dollar.
+- **Thu 3 Dec** — A Russian strike hits the Oasis mall in Kyiv (4 dead in
+  the mall); a tanker hits a mine in the Strait of Hormuz and burns;
+  Nepal declares 3,915 missing people dead; Eisenkot's coalition is back
+  on track in Israel; the WMO calls the 2026/27 El Niño the strongest
+  since records began in 1950; Lamine Yamal is out for the rest of 2026;
+  Nvidia's Jensen Huang faces the Senate for three hours on AI chips.
+- **Index** — Houthi debris hits a Riyadh tower (4 hurt); chess Game 8
+  drawn in 41 moves (Sindarov leads 5–3); Berlin summons Russia's envoy.
 
-Every panel carries its own day label, so no story is dated as a day it did
-not happen on. All seven scenes are drawn illustrations (no photographs, no
-borrowed artwork); the type is set with Playfair Display, EB Garamond and
-Oswald.
+All eight scenes are drawn illustrations (no photographs, no borrowed
+artwork); the type is set with Playfair Display, EB Garamond and Oswald.
 
 ## How it runs
 
